@@ -50,7 +50,8 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | 0x18            | 04           |  Centroid of mesh, Z Coordinate (Float)                      |
 | 0x1C            | 04           |  Bounding radius of mesh (Float)                             |
 | 0x20	          | 01           |  Texture number              (in PVR archive or mem offset)  | 
-| 0x28	          | 04           |  Light value                 (Float)         |
+| 0x24	          | 04           |  Specular light value                 (? bitflag )           |
+| 0x28	          | 04           |  Light value                 (Float  -3.5 + 3.5)         |
 | 0x2C	          | 04	         |  Transparency value	        (Float)    |
 | 0x30	          | 04           |  RED                         (Float)           |                                                   
 | 0x34	          | 04           |  GREEN                       (Float)           |                      
