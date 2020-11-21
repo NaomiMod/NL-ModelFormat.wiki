@@ -1,7 +1,7 @@
 The most commonly used types of Model Parameter + ISP / TSP are listed as follows:
 
 
-Type |Parameter    | ISP/TSP      | Opacity | Shadow |  Colour | Texture | UV bit|Notes|
+Type |Parameter    | ISP/TSP      | Opacity | Shadow |  Colour Type| Texture | UV bit|Notes|
 |--|-------------|--------------|---------|--------|--------------|---------|-------------|--------|
 | A| `2C 00 00 80` | `00 00 00 83`  |Opaque   |   No   |  Intensity 1 |     Yes | 32-bit | game models|
 | B| `2C 00 00 82` | `00 00 00 83`  |Translucent   |   No   |  Intensity 1 |     Yes | 32-bit | WIP |
