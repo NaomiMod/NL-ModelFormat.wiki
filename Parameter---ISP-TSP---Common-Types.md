@@ -18,4 +18,4 @@ Type | Parameter   | ISP/TSP        | Opacity   | Shadow  | Colour Type|  UV bit
 | M| `1D 00 00 80` | `00 00 40 83`  |Opaque     |   No    |  Floating  | 16-bit | WIP |
 | N| `9C 00 00 82` | `00 00 40 83`  |Translucent|   Yes   |  Floating  | 32-bit | WIP |
 | O| `9D 00 00 80` | `00 00 40 83`  |Opaque     |   Yes   |  Floating  | 16-bit | WIP |
-| P| `9D 00 00 80` | `00 00 40 83`  |Translucent|   Yes   |  Floating  | 16-bit | WIP |
+| P| `9D 00 00 82` | `00 00 40 83`  |Translucent|   Yes   |  Floating  | 16-bit | WIP |
