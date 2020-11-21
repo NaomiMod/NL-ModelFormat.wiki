@@ -40,8 +40,8 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | ----------------|--------------|------------------------------------------------------------- |
 | 0x00            | 50           |  Mesh Instructions                                           |  	
 | 0x00            | 08           |  Mesh Rendering settings                                     |
-| 0x00            | 01           |  Ambient lighting            (2C use / 3C don't use)         |
-| 0x03            | 01           |  Transparency                ( 80 Don't use / 82 - 83 Use)   |
+| 0x00            | 01           |  Model Parameter            ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Parameter---ISP-TSP---Common-Types)  )         |
+| 0x03            | 01           |  Image Synth & Shading Proc.              ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Parameter---ISP-TSP---Common-Types)  )         |
 | 0x08            | 01           |  Texture dimensions          ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Texture-Size-Table)  )
 | 0x0A            | 02           |  Texture flags    ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Texture-Flags-Table)  )
 | 0x0F            | 01           |  Texture color format        (RGB1555/ARGB1555/RGB565/RGB4444/ARGB4444)  |
