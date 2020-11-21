@@ -1,4 +1,4 @@
-The most commonly used types of Model Parameter + ISP / TSP are listed as follows:
+Most commonly used types of Model Parameter + ISP / TSP are listed as follows:
 
 
 Type | Parameter   | ISP/TSP        | Opacity   | Shadow  | Colour Type|  UV bit|   Notes      |
