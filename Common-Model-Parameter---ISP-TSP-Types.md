@@ -9,3 +9,9 @@ Type |Parameter    | ISP/TSP      | Opacity | Shadow |  Colour Type| Texture | U
 | D| `2D 00 00 80` | `00 00 40 83`  |Opaque   |   No   |  Intensity 1 |     Yes | 16-bit |WIP |
 | E| `AC 00 00 82` | `00 00 00 83`  |Translucent   |   Yes   |  Intensity 1 |     Yes | 32-bit | WIP |
 | F| `AD 00 00 80` | `00 00 40 83`  |Opaque   |  Yes   |  Intensity 1 |     Yes | 16-bit | WIP |
+| G| `1C 00 00 82` | `00 00 00 83`  |Translucent   |   No   |  Floating Color |     Yes | 32-bit | WIP |
+| H| `1C 00 00 80` | `00 00 00 83`  |Opaque   |   No   |  Floating Color |     Yes | 32-bit | WIP |
+| I| `2D 00 00 82` | `00 00 40 83`  |Translucent   |   No   |  Intensity 1 |     Yes | 16-bit | WIP |
+| J| `9C 00 00 80` | `00 00 00 83`  |Opaque   |   Yes   |  Floating Color |     Yes | 32-bit | WIP |
+| K| `1D 00 00 82` | `00 00 40 83`  |Translucent   |   No   |  Floating Color |     Yes | 16-bit | WIP |
+| L| `AD 00 00 82` | `00 00 40 83`  |Translucent   |   Yes   |  Intensity 1 |     Yes | 16-bit | WIP |
