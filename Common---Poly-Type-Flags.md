@@ -1,7 +1,9 @@
 Notes:
 
-Poly Type:
+Poly Type
+
 Regular: Draw a single strip combining vertex of a poly
+
 Triple: Value `X8-XF` , draw a separate strip each 3 vertex
 
 
@@ -28,7 +30,7 @@ Type | Value       | Shading    | Culling   | Poly Type   |  Notes      |
 | S| `6a 00 00 00` |    | |Triple |  WIP |
 | T| `71 00 00 00` |    | |Regular | WIP |
 | U| `71 01 00 00` |    | |Regular |  WIP |
-| V| `72 00 00 00` |    | |Regular1 |  WIP |
+| V| `72 00 00 00` |    | |Regular |  WIP |
 | W| `72 01 00 00` |    | |Regular |  Most Commonly used  |  
 | X| `73 00 00 00` |    | |Regular |    WIP |
 
