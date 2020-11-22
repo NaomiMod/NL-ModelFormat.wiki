@@ -67,10 +67,10 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | Address         | Length (hex) | Description                                                  |
 | ----------------|--------------|------------------------------------------------------------- | 
 | 0x00            | 08           |  Polygon Instructions                                        |
-| 0x00            | 04           |  Polygon Render:                                             | 
+| 0x00            | 04           |  Polygon Type:   [https://github.com/NaomiMod/NL-ModelFormat/wiki/Common---Poly-Type-Flags](Check the Table)                                       | 
 |                 |              |  - Poly Type 1:   (X1 Draw both sides / X2 Draw front)       |
 |                 |              |  - Poly Type 2:   (X8-XF , draw only as separate triangles   |
-| 0x04            | 04           |  For Poly Type 1 = Total verts, Poly type 2 = Tot.verts /3   | 
+| 0x04            | 04           |  `Total verts` ( Type 1) or `Total verts / 3` ( Type 2)   | 
 
 # Type A Vertex Struct
 
