@@ -4,7 +4,7 @@ Poly Type
 
 Regular: Draw a single strip combining vertex of a poly
 
-Triple: Draw a separate strip each 3 vertex (Values `X8-XF`)
+Triple: Draw a separate strip each 3 vertex ( values `X8-XF` )
 
 
 Type | Value       | Shading    | Culling   | Poly Type   |  Notes      |
