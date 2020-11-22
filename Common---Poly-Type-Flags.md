@@ -2,7 +2,7 @@ Notes:
 
 Poly Type 1:  Draw a single strip combining vertex of a poly
 
-Poly Type 2:  Value `X8-XF` , draw a strip each 3 vertex
+Poly Type 2:  Value `X8-XF` , draw a separate strip each 3 vertex
 
 
 Type | Value       | Shading    | Culling   | Poly Type   |  Notes      |
