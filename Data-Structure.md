@@ -69,7 +69,7 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | ----------------|--------------|------------------------------------------------------------- | 
 | 0x00            | 08           |  Polygon Instructions                                        |
 | 0x00            | 04           |  Polygon Type:  ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Common---Poly-Type-Flags)  )                    
-| 0x04            | 04           |  Total verts ( Type 1) or Total verts / 3 ( Type 2)   | 
+| 0x04            | 04           |  Total verts ( Regular-Type ) or Total verts / 3 ( Triple-Type)   | 
 
 # Type A Vertex Struct
 
