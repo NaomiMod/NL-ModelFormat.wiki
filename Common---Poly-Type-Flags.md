@@ -1,35 +1,35 @@
 Notes:
 
-Poly Type 1:  Draw a single strip combining vertex of a poly
-
-Poly Type 2:  Value `X8-XF` , draw a separate strip each 3 vertex
+Poly Type:
+Regular: Draw a single strip combining vertex of a poly
+Triple: Value `X8-XF` , draw a separate strip each 3 vertex
 
 
 Type | Value       | Shading    | Culling   | Poly Type   |  Notes      |
 |--|---------------|----------|-----------|---------|------------|
-| A| `0a 00 00 00` |    | |  2 |    WIP |
-| B| `11 00 00 00` |    | |1 |    WIP |
-| C| `12 00 00 00` |    | |1 |   WIP |
-| D| `13 00 00 00` |    | |1 |    WIP |
-| E| `16 00 00 00` |    | |1 |   WIP |
-| F| `31 00 00 00` |    | |1 |   WIP |
-| G| `31 01 00 00` |    | |1 |    WIP |
-| H| `32 00 00 00` |    | |1 |    WIP |
-| I| `33 00 00 00` |    | |1 |    WIP |
-| J| `43 00 00 00` |    | |1 |    WIP |
-| K| `49 00 00 00` |    | |2 |   WIP |
-| L| `4a 00 00 00` |    | |2 |  WIP |
-| M| `51 00 00 00` |    | |1 |  WIP |
-| N| `52 00 00 00` |    | |1 |   WIP |
-| O| `53 00 00 00` |    | |1 |    WIP |
-| P| `56 00 00 00` |    | |1 |  WIP |
-| Q| `5a 00 00 00` |    | |2|    WIP |
-| R| `69 00 00 00` |    | |2 |    WIP |
-| S| `6a 00 00 00` |    | |2 |  WIP |
-| T| `71 00 00 00` |    | |1 | WIP |
-| U| `71 01 00 00` |    | |1 |  WIP |
-| V| `72 00 00 00` |    | |1 |  WIP |
-| W| `72 01 00 00` |    | |1 |  Most Commonly used  |  
-| X| `73 00 00 00` |    | |1 |    WIP |
+| A| `0a 00 00 00` |    | |  Triple |    WIP |
+| B| `11 00 00 00` |    | |Regular |    WIP |
+| C| `12 00 00 00` |    | |Regular |   WIP |
+| D| `13 00 00 00` |    | |Regular |    WIP |
+| E| `16 00 00 00` |    | |Regular |   WIP |
+| F| `31 00 00 00` |    | |Regular |   WIP |
+| G| `31 01 00 00` |    | |Regular |    WIP |
+| H| `32 00 00 00` |    | |Regular |    WIP |
+| I| `33 00 00 00` |    | |Regular |    WIP |
+| J| `43 00 00 00` |    | |Regular |    WIP |
+| K| `49 00 00 00` |    | |Triple |   WIP |
+| L| `4a 00 00 00` |    | |Triple |  WIP |
+| M| `51 00 00 00` |    | |Regular |  WIP |
+| N| `52 00 00 00` |    | |Regular |   WIP |
+| O| `53 00 00 00` |    | |Regular |    WIP |
+| P| `56 00 00 00` |    | |Regular |  WIP |
+| Q| `5a 00 00 00` |    | |Triple|    WIP |
+| R| `69 00 00 00` |    | |Triple |    WIP |
+| S| `6a 00 00 00` |    | |Triple |  WIP |
+| T| `71 00 00 00` |    | |Regular | WIP |
+| U| `71 01 00 00` |    | |Regular |  WIP |
+| V| `72 00 00 00` |    | |Regular1 |  WIP |
+| W| `72 01 00 00` |    | |Regular |  Most Commonly used  |  
+| X| `73 00 00 00` |    | |Regular |    WIP |
 
 
