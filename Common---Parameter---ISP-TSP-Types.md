@@ -14,8 +14,9 @@ Type | Parameter   | ISP/TSP        | Opacity   | Shadow  | Colour Type|  UV bit
 | I| `3C 00 00 80` | `00 00 00 83`  |Opaque     |   No    |  Intensity 2 | 32-bit | used on child mesh |
 | J| `3C 00 00 82` | `00 00 00 83`  |Translucent|   No    |  Intensity 2 | 32-bit | used on child mesh|
 | K| `3D 00 00 80` | `00 00 40 83`  |Opaque     |   No    |  Intensity 2 | 16-bit | used on child mesh |
+| K| `3D 00 00 82` | `00 00 40 83`  |Translucent|   No    |  Intensity 2 | 16-bit | to be found in models |
 | L| `9C 00 00 80` | `00 00 00 83`  |Opaque     |   Yes   |  Floating    | 32-bit | WIP |
-| M| `9C 00 00 82` | `00 00 40 83`  |Translucent|   Yes   |  Floating    | 32-bit | WIP |
+| M| `9C 00 00 82` | `00 00 00 83`  |Translucent|   Yes   |  Floating    | 32-bit | WIP |
 | N| `9D 00 00 80` | `00 00 40 83`  |Opaque     |   Yes   |  Floating    | 16-bit | WIP |
 | O| `9D 00 00 82` | `00 00 40 83`  |Translucent|   Yes   |  Floating    | 16-bit | WIP |
 | P| `AC 00 00 80` | `00 00 00 83`  |Opaque     |  Yes    |  Intensity 1 | 32-bit | WIP |
