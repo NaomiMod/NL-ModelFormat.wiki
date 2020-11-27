@@ -42,7 +42,6 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | 0x00            | 04           |  Mesh Parameter            ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Common---Parameter---ISP-TSP-Types)  )         |
 | 0x04            | 04           |  Image Synth & Shading Proc.   |
 | 0x08            | 04           |  Texture & Shading Proc.                 |
-  |
 | 0x08            | 01           |  Texture size + Shadows ON/OFF (bit flag)     ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Texture-Size-Table)  )
 | 0x09            | 01           |  Texture filtering (bit flag)         ( 04 = OFF / 24 = Bilinear / A4 = trilinear? )
 | 0x0A            | 01           |  Texture flags    ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Texture-Flags-Table)  )
