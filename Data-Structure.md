@@ -59,7 +59,7 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | 0x30	          | 04           |  Vertex Color - RED                         (Float)           |                                                   
 | 0x34	          | 04           |  Vertex Color - GREEN                       (Float)           |                      
 | 0x38	          | 04           |  Vertex Color - BLUE                        (Float)           |
-| 0x3C	          | 04	         |  Specular Transparency value *UNUSED*	        (Float)    |
+| 0x3C	          | 04	         |  Specular Transparency value  	        (Float)    |
 | 0x40	          | 04           |  Specular Light - RED                         (Float)           |
 | 0x44	          | 04           |  Specular Light - GREEN                         (Float)           |
 | 0x48	          | 04           |  Specular Light - BLUE                         (Float)           |
