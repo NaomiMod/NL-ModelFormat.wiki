@@ -39,14 +39,14 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | Address         | Length (hex) | Description                                                  |
 | ----------------|--------------|------------------------------------------------------------- |
 | 0x00            | 50           |  Mesh Instructions                                           |  	
-| 0x00            | 04           |  Mesh Parameter            ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Common---Parameter---ISP-TSP-Types)  )         |
+| 0x00            | 04           |  Mesh Parameter            ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/2_Parameter---ISP-TSP-Types)  )         |
 | 0x04            | 04           |  Image Synth & Shading Proc.   |
 | 0x08            | 04           |  Texture & Shading Proc.                 |
-| 0x08            | 01           |  Texture size + Shadows ON/OFF (bit flag)     ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Texture-Size-Table)  )
+| 0x08            | 01           |  Texture size + Shadows ON/OFF (bit flag)     ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/5_Texture-Size-Table)  )
 | 0x09            | 01           |  Texture filtering (bit flag)         ( 04 = OFF / 24 = Bilinear / A4 = trilinear? )
-| 0x0A            | 01           |  U/V Flip + Clamp (bit flag)   ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Texture-Flags-Table)  )
-| 0x0B            | 01           |  SRC/DST Alpha Blending mode   ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Texture-Flags-Table)  )
-| 0x0C            | 04           |  Texture Control  (bit flag)            ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Parameter---ISP-TSP---Common-Types)  )       
+| 0x0A            | 01           |  U/V Flip + Clamp (bit flag)   ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/4_Texture-Flags-Table)  )
+| 0x0B            | 01           |  SRC/DST Alpha Blending mode   ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/5_Texture-Size-Table)  )
+| 0x0C            | 04           |  Texture Control  (bit flag)            ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/2_Parameter---ISP-TSP-Types)  )       
 | 0x0F            | 01           |  Texture color format        (RGB1555/ARGB1555/RGB565/RGB4444/ARGB4444)  |
 | 0x10            | 04           |  Centroid of mesh, X Coordinate (Float)                      |
 | 0x14            | 04           |  Centroid of mesh, Y Coordinate (Float)                      |
@@ -75,7 +75,7 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | Address         | Length (hex) | Description                                                  |
 | ----------------|--------------|------------------------------------------------------------- | 
 | 0x00            | 08           |  Polygon Instructions                                        |
-| 0x00            | 04           |  Polygon Type:  ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Common---Poly-Type-Flags)  )                    
+| 0x00            | 04           |  Polygon Type:  ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/3_Poly-Type-Flags)  )                    
 | 0x04            | 04           |  Total verts ( Regular-Type ) or Total verts / 3 ( Triple-Type)   | 
 
 # Type A Vertex Struct
