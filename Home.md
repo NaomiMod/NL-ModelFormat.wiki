@@ -6,9 +6,8 @@ This format were developed by AM2 division and extensively used by SEGA between 
 Currently there are two known NaomiLib versions: `NLOBJPUT Ver.0.99` and `0.8`, which were probably referencing the 3D software plugin used to export them.
 
 
-This section is a Work in Progress, click any page on the right side or start from:
+This section is a Work in Progress, click any page on the right side or start from [Data Structure](https://github.com/NaomiMod/NL-ModelFormat/wiki/1_Data-Structure)
 
-[https://github.com/NaomiMod/NL-ModelFormat/wiki/1.-Data-Structure](Data Struct)
 
 
 
