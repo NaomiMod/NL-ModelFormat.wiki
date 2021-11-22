@@ -8,7 +8,9 @@ Currently there are two known NaomiLib versions: `NLOBJPUT Ver.0.99` and `0.8`, 
 
 This section is a Work in Progress, click any page on the right side or start from [Data Structure](https://github.com/NaomiMod/NL-ModelFormat/wiki/1_Data-Structure)
 
+If you are looking to extract models from your games supporting NaomiLib, get my QBMS script: [NaomiLib Model Extractor](https://github.com/NaomiMod/games-ExtractTools/blob/main/NAOMI%20MODEL%20EXTRACTOR.bms)
 
+To open them check out [Blender NaomiLib plugin](https://github.com/NaomiMod/blender-NaomiLib)
 
 
 
