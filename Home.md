@@ -7,7 +7,7 @@ Currently there are two known NaomiLib versions: `NLOBJPUT Ver.0.99` and `0.8`, 
 
 
 This section is a Work in Progress, click any page on the right side or start from:
-[https://github.com/NaomiMod/NL-ModelFormat/wiki/Data-Structure](DataStructure)
+[https://github.com/NaomiMod/NL-ModelFormat/wiki/1.-Data-Structure](DataStructure)
 
 
 
