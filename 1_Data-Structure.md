@@ -22,15 +22,15 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 
 #  Header
 
-| Address         | Length (hex) | Description                                                  |
+| Address         | Length       | Description                                                  |
 | ----------------|--------------| -------------------------------------------------------------|
-| 0x00            | 18           |  Model header                                                |
-| 0x00            | 08           |  Naomi Lib Magic: `01 00 00 00 01 00 00 00`**                | 
+| 0x00            | 0x18         |  Model header                                                |
+| 0x00            | 0x08         |  Naomi Lib Magic: `01 00 00 00 01 00 00 00`**                | 
 |                 |              |            Note: **`01` at 0x4 may be `02`/`03`/`04` or `05` |
-| 0x08            | 04           |  Centroid of object, X Coordinate (Float)                    |
-| 0x0C            | 04           |  Centroid of object, Y Coordinate (Float)                    |
-| 0x10            | 04           |  Centroid of object, Z Coordinate (Float)                    |
-| 0x14            | 04           |  Bounding radius of object (Float)                           |
+| 0x08            | 0x04         |  Centroid of object, X Coordinate (Float)                    |
+| 0x0C            | 0x04         |  Centroid of object, Y Coordinate (Float)                    |
+| 0x10            | 0x04         |  Centroid of object, Z Coordinate (Float)                    |
+| 0x14            | 0x04         |  Bounding radius of object (Float)                           |
 
 
 
