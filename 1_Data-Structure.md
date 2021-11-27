@@ -20,7 +20,7 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 
 
 
-#  Header
+# Model Header
 
 | Address         | Length       | Description                                                  |
 | ----------------|--------------| -------------------------------------------------------------|
