@@ -3,13 +3,13 @@ Each model is created by following this sequence:
 `Model Header` --> `Mesh Struct` -->
 `Polygon 1 Header` --> `Vertex 1 Struct` --> `Polygon 2 Header` --> `Vertex 2 Struct`...
 
-Upon Mesh reaches specified length in Mesh struct, therefore it is concluded, one of these scenarios will happen:
+After the Mesh struct, when following for the length specified in the Mesh struct specified in `0x4c`, the mesh has reached its ending point. The very next thing to follow will then be either:
 
-* New Mesh Struct is appended, with relative Polygon Headers and Vertex Structs following up.
+* a new Mesh Struct, with its Polygon Headers and Vertex Structs as usual
 
 OR 
 
-* Model End Struct
+* a Model End Struct
 
 
 # Face-Generation
@@ -25,8 +25,8 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | Address         | Length (hex) | Description                                                  |
 | ----------------|--------------| -------------------------------------------------------------|
 | 0x00            | 18           |  Model header                                                |
-| 0x00            | 08           |  Naomi Lib Magic: 01 00 00 00 **01** 00 00 00 *              | 
-|                 |              |            Please note "01" at 0x4 could vary in 02-03-04-05 |
+| 0x00            | 08           |  Naomi Lib Magic: `01 00 00 00 01 00 00 00`**                | 
+|                 |              |            Note: **`01` at 0x4 may be `02`/`03`/`04` or `05` |
 | 0x08            | 04           |  Centroid of object, X Coordinate (Float)                    |
 | 0x0C            | 04           |  Centroid of object, Y Coordinate (Float)                    |
 | 0x10            | 04           |  Centroid of object, Z Coordinate (Float)                    |
@@ -104,7 +104,7 @@ To find target offset:`current Vertex Type B offset - ( FF FF FF F8 - Vertex Poi
 | Address         | Length       | Description                                                  |
 | ----------------|--------------|------------------------------------------------------------- |
 | 0x0	          | 0x08         |  Vertex Type B                                               |
-| 0x0	          | 0x04         |  NaN value to detect Type B (XX XX **FF 5F** - XX XX **FB 5F**)  |
+| 0x0	          | 0x04         |  `NaN` value to detect Type B (XX XX **FF 5F** - XX XX **FB 5F**)  |
 | 0x4	          | 0x04         |  Vertex Pointer                                                |
 
 
@@ -113,5 +113,5 @@ To find target offset:`current Vertex Type B offset - ( FF FF FF F8 - Vertex Poi
 | Address         | Length       | Description                                                  |
 | ----------------|--------------|------------------------------------------------------------- | 
 | 0x0             | 0x08         |  Model End                                                   |
-| 0x0             | 0x04         |  00 00 00 00                                                 |
+| 0x0             | 0x04         |  `00 00 00 00`                                                 |
 | 0x2             | 0x04         |  Total Vertex of model                                       |
