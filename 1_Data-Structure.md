@@ -9,7 +9,7 @@ After the Mesh struct, when following for the length specified in the Mesh struc
 
 OR 
 
-* a Model End Struct
+* Model End Struct
 
 
 # Face-Generation
