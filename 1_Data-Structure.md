@@ -124,4 +124,4 @@ To find target offset: `current Vertex Type B offset - ( 0xFFFFFFF8 - Vertex Poi
 | ----------------|--------------|------------------------------------------------------------- | 
 | 0x0             | 0x08         |  Model End                                                   |
 | 0x0             | 0x04         |  `00 00 00 00`                                                 |
-| 0x2             | 0x04         |  Total Vertex of model                                       |
+| 0x4             | 0x04         |  Total Vertex of model                                       |
