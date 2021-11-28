@@ -103,7 +103,7 @@ To find target offset: `current Vertex Type B offset - ( 0xFFFFFFF8 - Vertex Poi
 | Address         | Length       | Description                                                  |
 | ----------------|--------------|------------------------------------------------------------- |
 | 0x0	          | 0x08         |  Vertex Type B                                               |
-| 0x0	          | 0x04         |  `NaN` value to detect Type B (0xXXXX**FF5F**)  |
+| 0x0	          | 0x04         |  `NaN` value to detect Type B |
 | 0x4	          | 0x04         |  Vertex Pointer                                                |
 
 
