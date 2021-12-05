@@ -13,7 +13,7 @@ Strip and polygon parameters are determined with bitflags as follows:
 
 **Only Triangles:** Not a strip! Each 3 vertex will be a separate triangle
 
-**Metal U/V** To enable it requires model MAGIC value at offset `0x00`, being `0x04` or `0x05`
+**Metal U/V** To enable requires model MAGIC value at offset `0x00`, being `0x04` or `0x05`
 
 
 
