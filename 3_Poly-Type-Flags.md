@@ -17,6 +17,8 @@ Strip and polygon parameters are determined with bitflags as follows:
 
 
 
+***
+
 
 
 ### Commonly used types:
