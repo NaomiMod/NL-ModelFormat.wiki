@@ -1,6 +1,6 @@
-### Notes: Poly Type
+### Notes: Poly Type ( WIP )
 
-Strip type and polygon parameters are determined by a bitflag table as follows:
+Strip and polygon parameters are determined with bitflags as follows:
 
 |       | Bit 0 | Bit 1 | Bit 2 | Bit 3 | Bit 4 | Bit 5 | Bit 6 | Bit 7 | Bit 8 |
 |-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
