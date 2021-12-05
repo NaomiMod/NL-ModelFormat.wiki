@@ -4,8 +4,8 @@ Strip and polygon parameters are determined with bitflags as follows:
 
 |       | Bit 0 | Bit 1 | Bit 2 | Bit 3 | Bit 4 | Bit 5 | Bit 6 | Bit 7 | Bit 8 |
 |-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|   0   |Render side: Only Front| Two-Sided: Yes|Quad: No |Normal Strip| UNK   | UNK | Shading: Flat|Vertex Buffer: New strip |Metal U/V: No       |       
-|   1   |Render side: Only Back| Two-Sided: No |Quad: Yes |Only Triangles| UNK | UNK | Shading: Goraud|Vertex Buffer: Continue strip |Metal U/V: Yes
+|   0   |Render side: Only Front| Two-Sided: Yes|Quad: No |Normal Strip|   UNK   |   UNK   | Shading: Flat|Vertex Buffer: New strip |Metal U/V: No       |       
+|   1   |Render side: Only Back| Two-Sided: No |Quad: Yes |Only Triangles|   UNK   |   UNK   | Shading: Goraud|Vertex Buffer: Continue strip |Metal U/V: Yes
 
 
 
