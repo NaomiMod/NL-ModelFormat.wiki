@@ -15,7 +15,7 @@ Strip and polygon parameters are determined with bitflags as follows:
 
 **Metal U/V** To enable requires model MAGIC value at offset `0x00`, being `0x04` or `0x05`
 
-
+Credits to Egregiousguy for creating the awesome Excel bitflag template!
 
 ***
 
