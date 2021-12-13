@@ -4,8 +4,8 @@ Strip and polygon parameters are determined by bit flags as follows:
 
 |       | Bit 0 | Bit 1 | Bit 2 | Bit 3 | Bit 4 | Bit 5 | Bit 6 | Bit 7 | Bit 8 |
 |-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|   0   |Front_Face_Culling| Culling: No|Sprite (Quad): No |Triangles: No|Strip: No?|Super_Vertex_Index: No|Goraud Shading: No|Reuse_Global_Parameters: No |Environment mapping: No|         
-|   1   |Back_Face_Culling| Culling: Yes|Sprite (Quad): Yes |Triangles: Yes|Strip: Yes?|Super_Vertex_Index: Yes|Goraud Shading: Yes|Reuse_Global_Parameters: Yes |Environment mapping: Yes|
+|   0   |Front_Face_Culling| Culling: No|Sprite (Quad): No |Triangles: No|Strip: No?|Super_Vertex_Index: No|Goraud Shading: No|Reuse_Global_Params: No |Env maps: No|         
+|   1   |Back_Face_Culling| Culling: Yes|Sprite (Quad): Yes |Triangles: Yes|Strip: Yes?|Super_Vertex_Index: Yes|Goraud Shading: Yes|Reuse_Global_Params: Yes |Env map: Yes|
 
 
 **Environmental map** To enable requires model MAGIC value at offset `0x00`, being `0x04` or `0x05`
