@@ -4,21 +4,18 @@ Strip and polygon parameters are determined by bit flags as follows:
 
 |       | Bit 0 | Bit 1 | Bit 2 | Bit 3 | Bit 4 | Bit 5 | Bit 6 | Bit 7 | Bit 8 |
 |-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|   0   |Render side: Only Front| Two-Sided: Yes|Quad: No |Normal Strip|   UNK   |   UNK   | Shading: Flat|Vertex Buffer: New strip |Metal U/V: No         
-|   1   |Render side: Only Back| Two-Sided: No |Quad: Yes |Only Triangles|   UNK   |   UNK   | Shading: Goraud|Vertex Buffer: Continue strip |Metal U/V: Yes
+|   0   |Front_Face_Culling| Culling: No|Sprite (Quad): No |Triangles: No|Strip: No?|Super_Vertex_Index: No|Goraud Shading: No|Reuse_Global_Parameters: No |Environment mapping: No|         
+|   1   |Back_Face_Culling| Culling: Yes|Sprite (Quad): Yes |Triangles: Yes|Strip: Yes?|Super_Vertex_Index: Yes|Goraud Shading: Yes|Reuse_Global_Parameters: Yes |Environment mapping: Yes|
 
 
-
-**Regular:** Draw a triangle strip
-
-**Only Triangles:** Not a strip! Each 3 vertex will be a separate triangle
-
-**Metal U/V** To enable requires model MAGIC value at offset `0x00`, being `0x04` or `0x05`
+**Environmental map** To enable requires model MAGIC value at offset `0x00`, being `0x04` or `0x05`
 
 ***
 Please note the values have been reversed by setting up specific debug modes against thousands of model data, therefore it's subject to change / updates as we find new parameters.
 
-Credits to **Egregiousguy** for creating the awesome Excel bitflag form used for instant preview and data entry!
+Credits:
+**Egregiousguy** for creating the awesome Excel bitflag form used for instant preview and data entry!
+**MetalliC** for providing missing bitflags + naming parameters!
 
 ***
 
