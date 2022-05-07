@@ -26,7 +26,7 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 | ----------------|--------------| -------------------------------------------------------------|
 | 0x00            | 0x18         |  Model header                                                |
 | 0x00            | 0x04         |  Naomi globalflag0, values: 0 = pure beta / 1 = super index / -1 NULL     | 
-| 0x04            | 0x04         |  Naomi globalflag1, Check Table |
+| 0x04            | 0x04         |  Naomi globalflag1,  ([Check the Table](https://github.com/NaomiMod/NL-ModelFormat/wiki/Global_Flags1_Table)  )  |
 | 0x08            | 0x04         |  Centroid of object, X Coordinate (Float)                    |
 | 0x0C            | 0x04         |  Centroid of object, Y Coordinate (Float)                    |
 | 0x10            | 0x04         |  Centroid of object, Z Coordinate (Float)                    |
