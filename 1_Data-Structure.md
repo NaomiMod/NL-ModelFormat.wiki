@@ -107,10 +107,7 @@ To find target offset: `current Vertex Type B offset - ( 0xFFFFFFF8 - Vertex Poi
 | 0x4	          | 0x04         |  Vertex Pointer                                                |
 
 
-* Example:
-
-------
-VincentNL method (pysical offset) by using vertex pointer at 0x4:
+* VincentNL method (pysical offset) by using vertex pointer at 0x4:
 
 `Type_B_Offset - (0xF8FF FFFF - Vertex_Pointer)`   (little endian)
 
@@ -123,9 +120,9 @@ Vertex_Pointer: `0x00EA FFFF`
 Calculation:
 `0x4B98 - ( 0xF8FF FFFF - 0x00EA FFFF) = 0xA035` (little endian)
 Vertex offset at: `0x35A0`
-------
 
-Egregiousguy method (vertex index) by using vertex pointer at `0x0`:
+
+* Egregiousguy method (vertex index) by using vertex pointer at `0x0`:
 
 
 Every vertex is considered as a fixed value of `0x20`.
