@@ -110,22 +110,23 @@ Type B acts as a pointer to an already used vertex.
 VincentNL method (physical offset) by using vertex pointer at `0x4`:
 
 
-`Type_B_Offset - (0xF8FF FFFF - Vertex_Pointer)`   (little endian)
+Vertex_Offset = `Type_B_Offset - (0xFFFF FFF8 - Vertex_Pointer)`   (big endian)
 
 
 Example:
 
 
+Type_B_offset:  `0x4B98` (big endian)
+
 Data array:`0x80E8 FF5F` `00EA FFFF`   (little endian)
 
-Type_B_offset:  `0x4B98`
+Vertex_Pointer: `0x00EA FFFF` (little endian)
 
-Vertex_Pointer: `0x00EA FFFF`
 
 Calculation:
 
 
-`0x4B98 - ( 0xF8FF FFFF - 0x00EA FFFF) = 0xA035` (little endian)
+`0x4B98 - ( 0xFFFF FFF8 - 0xFFFF EA00) = 0x35A0` (big endian)
 
 Vertex offset at: `0x35A0`
 
@@ -141,9 +142,10 @@ By subtracting `0x1000000` to vertex pointer, then dividing by `0x20`, we know h
 Example:
 
 
+
 Data array:`0x80FE FF5F` `0xA8FE FFFF`   (little endian)
 
-Vertex_pointer: `0xFFFE80`
+Vertex_pointer: `0xFF FE80`  (big endian)
 
 Calculation:
 
