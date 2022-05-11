@@ -95,9 +95,8 @@ Face building formula is based on incremental vertex sequence: `(0, 1, 2)` `(1, 
 
 # Type B Vertex Struct:
 
-Type B acts as a pointer to an existing vertex.
+Type B acts as a pointer to an already used vertex.
 
-To find target offset: `current Vertex Type B offset - ( 0xFFFFFFF8 - Vertex Pointer)`
 
 
 | Address         | Length       | Description                                                  |
@@ -106,36 +105,54 @@ To find target offset: `current Vertex Type B offset - ( 0xFFFFFFF8 - Vertex Poi
 | 0x0	          | 0x04         |  `NaN` value to detect Type B / Vertex Index Counter|
 | 0x4	          | 0x04         |  Vertex Pointer                                                |
 
+## Vertex Offset Calculation:
 
-* VincentNL method (pysical offset) by using vertex pointer at 0x4:
+VincentNL method (physical offset) by using vertex pointer at `0x4`:
+
 
 `Type_B_Offset - (0xF8FF FFFF - Vertex_Pointer)`   (little endian)
 
 
 Example:
+
+
 Data array:`0x80E8 FF5F` `00EA FFFF`   (little endian)
+
 Type_B_offset:  `0x4B98`
+
 Vertex_Pointer: `0x00EA FFFF`
 
 Calculation:
+
+
 `0x4B98 - ( 0xF8FF FFFF - 0x00EA FFFF) = 0xA035` (little endian)
+
 Vertex offset at: `0x35A0`
 
+---
 
-* Egregiousguy method (vertex index) by using vertex pointer at `0x0`:
+Egregiousguy method (vertex index) by using vertex pointer at `0x0`:
 
 
 Every vertex is considered as a fixed value of `0x20`.
 By subtracting `0x1000000` to vertex pointer, then dividing by `0x20`, we know how many vertices back it is from Type_B_Offset.
 
+
 Example:
+
+
 Data array:`0x80FE FF5F` `0xA8FE FFFF`   (little endian)
+
 Vertex_pointer: `0xFFFE80`
 
 Calculation:
+
+
 `(0x1000000 - 0xFFFE80) / 0x20` = `0xC`      (big endian)
+
 Vertex offset is 12 `(0xC)` vertices back.
 
+---
 
 # Model End Struct:
 
